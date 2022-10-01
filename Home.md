@@ -40,7 +40,7 @@
 
 ### 1.4 Задача
 
-#### 1.4.1 [❓ репозиторий]()
+#### 1.4.1 [репозиторий](https://github.com/shutkxva/lawlessness)
 
 #### 1.4.2 [❓ landing page]()
 
