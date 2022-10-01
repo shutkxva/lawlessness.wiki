@@ -42,7 +42,7 @@
 
 #### 1.4.1 [репозиторий](https://github.com/shutkxva/lawlessness)
 
-#### 1.4.2 [❓ landing page]()
+#### 1.4.2 [landing page](https://github.com/shutkxva/lawlessness/wiki/Home/_edit)
 
 #### 1.4.3 [пользовательская история](https://github.com/shutkxva/lawlessness/issues) [✋ пример](https://github.com/stankin/oop-app/issues/38)
 - <Кто (автор)>
