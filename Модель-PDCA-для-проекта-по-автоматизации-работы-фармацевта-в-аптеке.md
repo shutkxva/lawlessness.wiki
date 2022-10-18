@@ -1,3 +1,4 @@
+АВТОМАТИЗАЦИЯ РАБОТЫ ФАРМАЦЕВТА
 <b>Процессная модель "Как было"</b>
 
 ![image](https://user-images.githubusercontent.com/92054994/193461428-0f8c399d-5508-489b-8f3d-be9852e3cf90.png)
