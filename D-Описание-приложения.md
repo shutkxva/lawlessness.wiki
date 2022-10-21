@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/89843046/196964659-3eb13392-aa7c-4a01-992e-df5789e00b25.png)
 ![image](https://user-images.githubusercontent.com/89843046/196965411-ad9b8b55-61b0-4b9d-b281-0687b0be54de.png)
-![image](https://user-images.githubusercontent.com/89843046/196965475-5cbb65a8-a1c3-474a-8d27-1d34f715aafc.png)
+![image](https://user-images.githubusercontent.com/92054994/197165176-afb99c6e-da91-46f9-a80b-e6698869c88e.png)
 
 <b><h2>2. Доработка (2 итерация)</h2>
 
