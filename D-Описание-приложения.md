@@ -11,4 +11,4 @@
 По требованию заказчика было убрано одно действующее лицо (провизор). Теперь диаграмма вариантов использования и интерфейс выглядят следующим образом:
 
 ![image](https://user-images.githubusercontent.com/89843046/196965632-c690fb77-3afb-4bf4-b297-3795b06b8f25.png)
-![image](https://user-images.githubusercontent.com/89843046/196965670-ebf22316-e843-43aa-8869-aeb87ebd395a.png)
+![image](https://user-images.githubusercontent.com/92054994/197165435-48051861-42d4-4b3b-abf1-adaf701c4c5d.png)
