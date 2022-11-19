@@ -6,8 +6,9 @@
 
 ![image](https://user-images.githubusercontent.com/92054994/202839779-9a396e3c-f6d9-44a7-9f9c-753c8a4040a5.png)
 <br>
-<b><h2>2. Диаграмма классов (Class Diagram)</h2>
+<b><h2>2. Диаграммы классов (Class Diagram)</h2>
 
+<b><h3>2.1. Диаграммы классов (Class Diagram)</h2>
 
 <br>
 <b><h2>3. Диаграмма последовательности (Sequence Diagram)</h2>
