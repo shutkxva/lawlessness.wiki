@@ -39,5 +39,5 @@
 <br>Рогатов Арсений
 <br>[Николаева Ангелина](https://github.com/angelnnik/PIS/wiki/UML-для-ВКР)
 <br>Попова Алина
-<br>Деминова Юлиана
+<br>[Деминова Юлиана](https://github.com/dielellis/PIS/wiki/UML-для-ВКР)
 <br>Сарыбаева Анна
