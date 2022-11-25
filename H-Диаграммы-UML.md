@@ -40,4 +40,4 @@
 <br>[Николаева Ангелина](https://github.com/angelnnik/PIS/wiki/UML-для-ВКР)
 <br>[Попова Алина](https://github.com/nodisoap/pis/wiki/UML-%D0%B4%D0%BB%D1%8F-%D0%92%D0%9A%D0%A0)
 <br>[Деминова Юлиана](https://github.com/dielellis/PIS/wiki/UML-для-ВКР)
-<br>[Сарыбаева Анна](https://github.com/anyasarybaeva/VKR/wiki/UML)
+<br>[Сарыбаева Анна](https://github.com/anyasarybaeva/VKR/wiki/Диаграммы-UML-для-ВКР)
