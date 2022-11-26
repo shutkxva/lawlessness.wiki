@@ -37,7 +37,7 @@
 
 [Шуткова Алина](https://github.com/shutkxva/PrIS/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-UML-%D0%B4%D0%BB%D1%8F-%D0%92%D0%9A%D0%A0)
 <br>[Рогатов Арсений](https://github.com/arsenyrogatov/PIS/wiki/UML-%D0%B4%D0%BB%D1%8F-%D0%92%D0%9AP)
-<br>[Николаева Ангелина](https://github.com/angelnnik/PIS/wiki/UML-для-ВКР)
+<br>[Николаева Ангелина](https://github.com/angelnnik/PIS/wiki/ПИС-Николаева-Ангелина,-ИДБ-19-06#выпускная-квалификационная-работа)
 <br>[Попова Алина](https://github.com/nodisoap/pis/wiki/UML-%D0%B4%D0%BB%D1%8F-%D0%92%D0%9A%D0%A0)
 <br>[Деминова Юлиана](https://github.com/dielellis/PIS/wiki/UML-для-ВКР)
 <br>[Сарыбаева Анна](https://github.com/anyasarybaeva/VKR/wiki/Диаграммы-UML-для-ВКР)
